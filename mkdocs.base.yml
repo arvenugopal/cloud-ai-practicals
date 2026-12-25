@@ -1,0 +1,46 @@
+site_name: Cloud and AI practicals
+site_url: https://arvenugopal.github.io/cloud-ai-practicals/
+site_description: Step-by-step labs on AWS, Google Cloud and Azure, then AI agent labs on all three. Free path first.
+site_author: Venugopal A.R.
+copyright: Copyright &copy; 2026 Venugopal A.R.
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Dark mode
+    - scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Light mode
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+plugins:
+  - search
+
+validation:
+  links:
+    not_found: warn
+    anchors: info

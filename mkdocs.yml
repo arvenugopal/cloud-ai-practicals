@@ -1,0 +1,190 @@
+site_name: Cloud and AI practicals
+site_url: https://arvenugopal.github.io/cloud-ai-practicals/
+site_description: Step-by-step labs on AWS, Google Cloud and Azure, then AI agent labs on all three. Free path first.
+site_author: Venugopal A.R.
+copyright: Copyright &copy; 2026 Venugopal A.R.
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Dark mode
+    - scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Light mode
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+plugins:
+  - search
+
+validation:
+  links:
+    not_found: warn
+    anchors: info
+
+nav:
+  - "Home": index.md
+  - "How the course works": how-it-works.md
+  - "AWS":
+      - "Start here": aws/index.md
+      - "Labs 01 to 12: basics":
+          - "Lab 01: Safe account": aws/labs/01-safe-account.md
+          - "Lab 02: Shell and CLI": aws/labs/02-shell-and-cli.md
+          - "Lab 03: Identity": aws/labs/03-identity.md
+          - "Lab 04: Storage": aws/labs/04-storage.md
+          - "Lab 05: Networking": aws/labs/05-networking.md
+          - "Lab 06: Virtual machine": aws/labs/06-virtual-machine.md
+          - "Lab 07: Database": aws/labs/07-database.md
+          - "Lab 08: Serverless": aws/labs/08-serverless.md
+          - "Lab 09: Containers": aws/labs/09-containers.md
+          - "Lab 10: Infrastructure as code": aws/labs/10-infrastructure-as-code.md
+          - "Lab 11: Logs and alarms": aws/labs/11-logs-and-alarms.md
+          - "Lab 12: Clean-up and bill": aws/labs/12-cleanup-and-bill.md
+      - "Labs 13 to 24: advanced":
+          - "Lab 13: Load balancing and Auto Scaling": aws/labs/13-load-balancing-and-auto-scaling.md
+          - "Lab 14: Relational database": aws/labs/14-relational-database.md
+          - "Lab 15: Private networking": aws/labs/15-private-networking.md
+          - "Lab 16: Connecting networks": aws/labs/16-connecting-networks.md
+          - "Lab 17: DNS and content delivery": aws/labs/17-dns-and-content-delivery.md
+          - "Lab 18: Messaging, events and streams": aws/labs/18-messaging-events-and-streams.md
+          - "Lab 19: Serverless API and workflows": aws/labs/19-serverless-api-and-workflows.md
+          - "Lab 20: Kubernetes on EKS": aws/labs/20-kubernetes-on-eks.md
+          - "Lab 21: Encryption and secrets": aws/labs/21-encryption-and-secrets.md
+          - "Lab 22: Multi-account guardrails": aws/labs/22-multi-account-guardrails.md
+          - "Lab 23: Shared files, backup and disaster recovery": aws/labs/23-shared-files-backup-and-dr.md
+          - "Lab 24: Well-Architected and cost review": aws/labs/24-well-architected-and-cost-review.md
+      - "When you are stuck": aws/stuck.md
+      - "Glossary": aws/glossary.md
+  - "Google Cloud":
+      - "Start here": gcp/index.md
+      - "Labs 01 to 12: basics":
+          - "Lab 01: Safe account": gcp/labs/01-safe-account.md
+          - "Lab 02: Shell and CLI": gcp/labs/02-shell-and-cli.md
+          - "Lab 03: Identity": gcp/labs/03-identity.md
+          - "Lab 04: Storage": gcp/labs/04-storage.md
+          - "Lab 05: Networking": gcp/labs/05-networking.md
+          - "Lab 06: Virtual machine": gcp/labs/06-virtual-machine.md
+          - "Lab 07: Database": gcp/labs/07-database.md
+          - "Lab 08: Serverless": gcp/labs/08-serverless.md
+          - "Lab 09: Containers": gcp/labs/09-containers.md
+          - "Lab 10: Infrastructure as code": gcp/labs/10-infrastructure-as-code.md
+          - "Lab 11: Logs and alarms": gcp/labs/11-logs-and-alarms.md
+          - "Lab 12: Clean-up and bill": gcp/labs/12-cleanup-and-bill.md
+      - "Labs 13 to 24: advanced":
+          - "Lab 13: Load balancing and autoscaling": gcp/labs/13-load-balancing.md
+          - "Lab 14: Managed SQL database": gcp/labs/14-managed-sql.md
+          - "Lab 15: Private networking": gcp/labs/15-private-networking.md
+          - "Lab 16: Hybrid and shared networks": gcp/labs/16-hybrid-networking.md
+          - "Lab 17: DNS and CDN": gcp/labs/17-dns-and-cdn.md
+          - "Lab 18: Messaging and events": gcp/labs/18-messaging-and-events.md
+          - "Lab 19: Serverless deep dive": gcp/labs/19-serverless-deep-dive.md
+          - "Lab 20: Kubernetes": gcp/labs/20-kubernetes.md
+          - "Lab 21: Encryption and secrets": gcp/labs/21-encryption-and-secrets.md
+          - "Lab 22: Organisation guardrails": gcp/labs/22-organisation-guardrails.md
+          - "Lab 23: Backup and disaster recovery": gcp/labs/23-backup-and-dr.md
+          - "Lab 24: Architecture review and cost": gcp/labs/24-architecture-and-cost.md
+      - "When you are stuck": gcp/stuck.md
+      - "Glossary": gcp/glossary.md
+  - "Azure":
+      - "Start here": azure/index.md
+      - "Labs 01 to 12: basics":
+          - "Lab 01: Safe account": azure/labs/01-safe-account.md
+          - "Lab 02: Shell and CLI": azure/labs/02-shell-and-cli.md
+          - "Lab 03: Identity": azure/labs/03-identity.md
+          - "Lab 04: Storage": azure/labs/04-storage.md
+          - "Lab 05: Networking": azure/labs/05-networking.md
+          - "Lab 06: Virtual machine": azure/labs/06-virtual-machine.md
+          - "Lab 07: Database": azure/labs/07-database.md
+          - "Lab 08: Serverless": azure/labs/08-serverless.md
+          - "Lab 09: Containers": azure/labs/09-containers.md
+          - "Lab 10: Infrastructure as code": azure/labs/10-infrastructure-as-code.md
+          - "Lab 11: Logs and alarms": azure/labs/11-logs-and-alarms.md
+          - "Lab 12: Clean-up and bill": azure/labs/12-cleanup-and-bill.md
+      - "Labs 13 to 24: advanced":
+          - "Lab 13: Load balancing and scale sets": azure/labs/13-load-balancing-and-scale-sets.md
+          - "Lab 14: Managed SQL database": azure/labs/14-managed-sql-database.md
+          - "Lab 15: Private networking": azure/labs/15-private-networking.md
+          - "Lab 16: Hub and spoke": azure/labs/16-hub-and-spoke.md
+          - "Lab 17: DNS and global delivery": azure/labs/17-dns-and-global-delivery.md
+          - "Lab 18: Messaging and events": azure/labs/18-messaging-and-events.md
+          - "Lab 19: Serverless deep dive": azure/labs/19-serverless-deep-dive.md
+          - "Lab 20: Kubernetes": azure/labs/20-kubernetes.md
+          - "Lab 21: Key Vault and encryption": azure/labs/21-key-vault-and-encryption.md
+          - "Lab 22: Governance at scale": azure/labs/22-governance-at-scale.md
+          - "Lab 23: Backup and disaster recovery": azure/labs/23-backup-and-disaster-recovery.md
+          - "Lab 24: Well-Architected and cost review": azure/labs/24-well-architected-and-cost-review.md
+      - "When you are stuck": azure/stuck.md
+      - "Glossary": azure/glossary.md
+  - "AI agent labs":
+      - "Start here": ai/index.md
+      - "Shared labs S0 to S3":
+          - "Lab S0: Set up your machine": ai/shared/S0-setup.md
+          - "Lab S1: The agent loop": ai/shared/S1-agent-loop.md
+          - "Lab S2: Tools over MCP, and a second agent over A2A": ai/shared/S2-mcp-and-a2a.md
+          - "Lab S3: Evals, tracing and guards": ai/shared/S3-evals-tracing-guards.md
+      - "Google Cloud track":
+          - "Track overview": ai/gcp/index.md
+          - "Lab G01: Model calls with the Google Gen AI SDK": ai/gcp/G01-model-calls.md
+          - "Lab G02: Your first ADK agent": ai/gcp/G02-first-adk-agent.md
+          - "Lab G03: MCP and A2A in ADK": ai/gcp/G03-mcp-and-a2a.md
+          - "Lab G04: Many agents, one team": ai/gcp/G04-multi-agent.md
+          - "Lab G05: Sessions, state and memory": ai/gcp/G05-sessions-memory.md
+          - "Lab G06: Knowledge with citations (RAG)": ai/gcp/G06-knowledge.md
+          - "Lab G07: Safety guards and Model Armor": ai/gcp/G07-safety.md
+          - "Lab G08: Human approval and data protection": ai/gcp/G08-approval-data-protection.md
+          - "Lab G09: Agent identity, a registry and a gateway": ai/gcp/G09-identity-gateway.md
+          - "Lab G10: Evals, a regression gate, and traces": ai/gcp/G10-evals-tracing.md
+          - "Lab G11: Deploy, count the cost, and tear down": ai/gcp/G11-deploy-cost.md
+      - "AWS track":
+          - "Track overview": ai/aws/index.md
+          - "Lab A01: Model calls with the Bedrock Converse API": ai/aws/A01-model-calls.md
+          - "Lab A02: Your first Strands agent": ai/aws/A02-first-strands-agent.md
+          - "Lab A03: MCP and A2A with Strands, and AgentCore Gateway": ai/aws/A03-mcp-and-a2a.md
+          - "Lab A04: Multi-agent patterns in Strands": ai/aws/A04-multi-agent.md
+          - "Lab A05: Short-term and long-term memory": ai/aws/A05-memory.md
+          - "Lab A06: Knowledge from runbooks, with citations": ai/aws/A06-knowledge.md
+          - "Lab A07: Safety guards, local and Bedrock Guardrails": ai/aws/A07-safety.md
+          - "Lab A08: Human approval with Step Functions, and personal data protection": ai/aws/A08-approval-and-data-protection.md
+          - "Lab A09: Identity and policy with Cedar": ai/aws/A09-identity-and-policy.md
+          - "Lab A10: Observability and a regression gate": ai/aws/A10-observability-and-evals.md
+          - "Lab A11: Deploy to AgentCore Runtime, and keep the bill at zero": ai/aws/A11-deploy-and-cost.md
+      - "Azure track":
+          - "Track overview": ai/azure/index.md
+          - "Lab Z01: Model calls through the Responses API": ai/azure/Z01-model-calls.md
+          - "Lab Z02: Your first agent in Microsoft Agent Framework": ai/azure/Z02-first-agent.md
+          - "Lab Z03: MCP tools and A2A in Agent Framework": ai/azure/Z03-mcp-and-a2a.md
+          - "Lab Z04: Multi-agent workflows": ai/azure/Z04-multi-agent-workflows.md
+          - "Lab Z05: Memory": ai/azure/Z05-memory.md
+          - "Lab Z06: Knowledge with agentic retrieval and citations": ai/azure/Z06-knowledge.md
+          - "Lab Z07: Safety guards and Foundry guardrails": ai/azure/Z07-safety.md
+          - "Lab Z08: Approval that waits for a person, and data protection": ai/azure/Z08-approval-and-data-protection.md
+          - "Lab Z09: Identity for agents, and least privilege": ai/azure/Z09-identity.md
+          - "Lab Z10: Tracing and a regression gate": ai/azure/Z10-tracing-and-evals.md
+          - "Lab Z11: Deploy the agent and know what it costs": ai/azure/Z11-deploy-and-cost.md
+      - "When you are stuck": ai/stuck.md
+      - "Glossary": ai/glossary.md
+  - "Time and cost": costs.md
+  - "Clean up": cleanup.md
