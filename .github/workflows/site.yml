@@ -37,7 +37,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if gh api "repos/${{ github.repository }}/pages" --jq .build_type 2>/dev/null | grep -q workflow; then
+          result=$(gh api "repos/${{ github.repository }}/pages" --jq .build_type 2>&1 || true)
+          echo "Pages API says: $result"
+          if grep -q workflow <<< "$result" || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "enabled=true" >> "$GITHUB_OUTPUT"
           else
             echo "enabled=false" >> "$GITHUB_OUTPUT"
