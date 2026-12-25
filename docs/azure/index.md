@@ -1,5 +1,6 @@
 # Azure practicals
 
+
 Twenty-four step-by-step labs. Labs 01 to 12 take you from "I have never opened Azure" to building, watching and cleaning up real cloud resources. Labs 13 to 24 go on to the designs an Azure solutions architect works with every day (the level of the AZ-305 exam): load balancing, private networks, hub and spoke, messaging, Kubernetes, Key Vault, governance, disaster recovery and cost reviews.
 
 You do not need any cloud experience. Every lab tells you exactly what to type, what you should see, what to do when it goes wrong, and how to delete what you made.

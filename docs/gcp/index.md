@@ -1,5 +1,6 @@
 # Google Cloud practicals
 
+
 Twenty-four small, step-by-step labs that take you from "I have never opened Google Cloud" to building, watching and cleaning up real cloud resources. Labs 01 to 12 are the foundations. Labs 13 to 24 go on to the level of the Google Cloud Professional Cloud Architect: load balancing, managed databases, private and hybrid networks, events, serverless, Kubernetes, encryption, guardrails, disaster recovery and cost.
 
 You do not need any cloud experience. Every lab tells you exactly what to type, what you should see, what to do when it goes wrong, and how to delete what you made.

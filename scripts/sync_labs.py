@@ -92,6 +92,8 @@ def rewrite(text: str, src: Path, page: Path, mapping: dict[Path, Path]) -> str:
 
     out, in_fence = [], False
     for line in text.splitlines():
+        if line.startswith("**Read online:**"):
+            continue  # the site does not need a link to itself
         if FENCE.match(line.strip()):
             in_fence = not in_fence
         out.append(line if in_fence else LINK.sub(fix, line))

@@ -1,5 +1,6 @@
 # AI agent labs
 
+
 Hands-on labs for building AI agents that are fit for production: not a chat demo, but an agent that calls tools, talks to other agents, is tested, traced, kept within a budget, and never changes anything without a person saying yes.
 
 You build one agent all the way through: a **CloudOps assistant** for a small platform team. It answers questions from the team's runbooks, checks a (simulated) cloud inventory and cost data, and raises change requests that a person must approve.

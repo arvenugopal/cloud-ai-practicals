@@ -1,5 +1,6 @@
 # AWS practicals
 
+
 Twenty-four small, step-by-step labs that take you from "I have never opened AWS" to building, watching and cleaning up real cloud resources. Labs 01 to 12 are the foundations. Labs 13 to 24 go on to the level of the AWS Certified Solutions Architect – Associate: load balancing and Auto Scaling, relational databases, private and connected networks, DNS and CloudFront, messaging and events, serverless APIs and workflows, Kubernetes on EKS, encryption, multi-account guardrails, backup and disaster recovery, and the Well-Architected review.
 
 You do not need any cloud experience. Every lab tells you exactly what to type, what you should see, what to do when it goes wrong, and how to delete what you made.
